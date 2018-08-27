@@ -1,4 +1,4 @@
-## Australian Government Design System Wiki 📕
+## 📕 Australian Government Design System Wiki
 
 This wiki contains articles on getting started and learning the some of the basic functionality of the design system. Feel free to contribute or add any suggestions.
 
