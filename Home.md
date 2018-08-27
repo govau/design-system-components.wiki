@@ -1,7 +1,7 @@
 ## Welcome to the Australian Government Design System Wiki!
 
 
-### Getting Started Guides
+### Getting Started Guides (more coming soon!)
 
 - [Using the font size and space functions](https://github.com/govau/uikit/wiki/How-to-use-the-new-font-size-and-space-functions)
 
