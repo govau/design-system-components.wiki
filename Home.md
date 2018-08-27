@@ -11,4 +11,4 @@ You can visit the [Design Systems Documentation Website](https://designsystem.go
 
 ### Contact us
 
-You can get in touch with us via the [Community Forums](https://govau-guides.slack.com) or our [Slack Channel](govau-guides.slack.com)
+Reach out if you need support or have any ideas via the [Community Forums](https://govau-guides.slack.com) or our [Slack Channel](govau-guides.slack.com) 😄
