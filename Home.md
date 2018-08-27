@@ -7,7 +7,7 @@
 
 ### Documentation
 
-You can visit the [Design Systems Documentation Website](https://designsystem.gov.au/components/) for detailed information for each of the components.
+The [Design Systems Documentation Website](https://designsystem.gov.au/components/) has detailed information for each of the components.
 
 ### Contact us
 
