@@ -8,3 +8,7 @@
 ### Documentation
 
 You can visit the [Design Systems Documentation Website](https://designsystem.gov.au/components/) for detailed information for each of the components.
+
+### Contact us
+
+You can get in touch with us via the [Community Forums](https://govau-guides.slack.com) or our [Slack Channel](govau-guides.slack.com)
