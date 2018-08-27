@@ -1,6 +1,6 @@
 ## 📕 Australian Government Design System Wiki
 
-This wiki contains articles on getting started and learning the some of the basic functionality of the design system. Feel free to contribute or add any suggestions.
+This wiki contains articles on getting started and learning the some of the basic functionality of the design system.
 
 
 ### Getting started
@@ -16,6 +16,11 @@ This wiki contains articles on getting started and learning the some of the basi
 ### Documentation
 
 The [Design Systems Documentation Website](https://designsystem.gov.au/components/) has detailed information for each of the components.
+
+
+### Contribute
+
+Feel free to contribute to the wiki or add provide suggestions.
 
 
 ### Contact us
