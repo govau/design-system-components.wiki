@@ -117,7 +117,7 @@ p {
 ```
 and in the browser:
 
-<image src="https://user-images.githubusercontent.com/20184809/44181724-b3230700-a146-11e8-9c04-181d478c528a.png" width="300" />
+<img src="https://user-images.githubusercontent.com/20184809/44181724-b3230700-a146-11e8-9c04-181d478c528a.png" width="300" />
 
 
 This gives a total element height of `40px` * 1.3 = `52px`.
@@ -151,7 +151,7 @@ p {
 
 And in the browser:
 
-<image src="https://user-images.githubusercontent.com/20184809/44181784-072deb80-a147-11e8-91ed-9ad234090347.png" width="300" />
+<img src="https://user-images.githubusercontent.com/20184809/44181784-072deb80-a147-11e8-91ed-9ad234090347.png" width="300" />
 
 This gives a total element height of `40px` * 1.225 = `49px`.
 
