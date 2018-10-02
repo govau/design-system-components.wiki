@@ -10,7 +10,7 @@ This wiki contains articles on getting started and learning the some of the basi
 
 ### Customising the design system
 
-- [Using the font size and space functions](https://github.com/govau/uikit/wiki/How-to-use-the-new-font-size-and-space-functions)
+- [Using the font size and space functions](https://github.com/govau/uikit/wiki/How-to-use-the-font-size-and-space-functions)
 
 
 ### Documentation
